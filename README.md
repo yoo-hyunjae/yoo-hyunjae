@@ -4,12 +4,6 @@
 
 [yoohyunjae.com](https://yoohyunjae.com/) · [English](https://yoohyunjae.com/en/)
 
-## 프로젝트
-
-- [이사큐브](https://yoohyunjae.com/projects/isacube) — 방별 영상 기반 AI 이사 견적·3D 적재 웹 서비스
-- [현장 위험 찾기](https://yoohyunjae.com/projects/site-safety) — 제5회 대국민 K-water AI 경진대회 대상, 오프라인 안전 위험 탐지 AI
-- [곁](https://yoohyunjae.com/projects/gyeot) — 로컬 파일·문서 작업 도구
-
 ## 이력
 
 | 시기 | 구분 | 내용 | 비고 |
